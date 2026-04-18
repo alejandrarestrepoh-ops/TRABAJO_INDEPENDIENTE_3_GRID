@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    background-color: #ffffff;
+}
+
+span {
+    color: #cc0000; 
+}
+
+.hero {
+    position: relative; 
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr; 
+    overflow: hidden;
+}
+
+.hero img.imagen-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1;       
+    filter: brightness(0.5); 
+}
+
+
+.navbar {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+.menu {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    list-style: none;
+    justify-content: center;
+}
+
+.nav-btn {
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    align-self: center;
+    justify-self: center;
+    max-width: 900px;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+.hero-btns {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.btn-primary {
+    background: #cc0000;
+    color: white; 
+    border: none; 
+    padding: 15px 35px; 
+    cursor: pointer; 
+}
+
+.btn-secondary { 
+    background: white; 
+    color: black; 
+    border: none; 
+    padding: 15px 35px; 
+    cursor: pointer; 
+}
+
+.causa-urgente {
+    position: relative; 
+    width: 100vw;
+    padding: 100px 50px;
+    color: white;
+    overflow: hidden; 
+    display: flex;
+    justify-content: center;
+}
+
+.img-fondo-causa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1;       
+    filter: brightness(0.3);
+}
+
+.causa-container {
+    position: relative;
+    z-index: 1; 
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 50px;
+    max-width: 1200px;
+}
+
+.card-donacion {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 450px; 
+    color: white;
+}
+
+.card-donacion h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+
+.grid-montos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 10px; 
+    margin-bottom: 20px;
+}
+
+.grid-montos button, .grid-montos input {
+    background: white;
+    border: none;
+    padding: 12px 5px; 
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+
+.grid-montos input {
+    width: 100%;
+    outline: none;
+}
+
+.grid-montos button:hover {
+    background: #cc0000;
+    color: white;
+}
+
+.btn-continuar {
+    width: 100%;
+    background: #5cb85c; 
+    color: white;
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.btn-continuar:hover {
+    filter: brightness(1.1);
+}
+
+.hero-features {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    width: 85%;
+    margin: -50px auto 0 auto; 
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 10;
+}
+
+.feature-item {
+    padding: 30px;
+    text-align: center;
+    border-right: 1px solid #eeeeee;
+}
+
+.feature-item.active {
+    background-color: #cc0000;
+    color: white;
+}
+
+.proyectos {
+    padding: 120px 50px 80px 50px;
+    background-color: #f9f9f9;
+}
+
+.proyectos-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    display: grid;
+    grid-template-rows: 250px 1fr auto; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-btn {
+    background: transparent;
+    border: 1px solid #cc0000;
+    color: #cc0000;
+    margin: 20px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: #cc0000;
+    color: white;
+}
